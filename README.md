@@ -1,7 +1,7 @@
-# Keys Locked Inside
+# The Whole Deal
 
-[![make.fun · u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
-[![rank](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/luoyu101/keys-locked/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
-[![reward](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/luoyu101/keys-locked/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+[![make.fun · u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33](https://make.fun/badge/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33.svg)](https://make.fun/bounty/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33)
+[![rank](https://make.fun/badge/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33/luoyu101/keys-locked/rank.svg)](https://make.fun/bounty/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33)
+[![reward](https://make.fun/badge/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33/luoyu101/keys-locked/reward.svg)](https://make.fun/bounty/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33)
 
-Writes the keys' one-sentence excuse to `entry.txt`.
+Writes the signed 2027 deal to `entry.txt`.
